@@ -1,0 +1,5 @@
+Roca 3 4
+Bomba 4 3 1
+Terricola 1 1 
+Extraterrestre 7 2
+Bomba 6 6 1
